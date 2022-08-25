@@ -4,7 +4,10 @@
         - No Entity name (AE-112000)
         - No mandatory attribute value (AE-113000)
 
-    - parameter type is wrong (AE-110000)
+    - parameter is wrong (AE-120000)
+      - parameter type is wrong (AE-121000)
+      - parameter exceed limit(AE-122000)
+      
     - general error (AE-199999)
 
 * System regulated error (AE-200000)
