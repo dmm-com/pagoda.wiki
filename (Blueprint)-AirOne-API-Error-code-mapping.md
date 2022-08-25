@@ -5,10 +5,10 @@
         - 必須属性がない (AE-113000)
 
     - parameter type is wrong (AE-110000)
-    - general error (AE-1ZZZZZ)
+    - general error (AE-199999)
 
 * System regulated error (AE-200000)
     - permission denied (AE-210000)
     - duplicated object exists (AE-220000)
     - target object doesn't exist (AE-230000)
-    - general error (AE-2ZZZZZ)
+    - general error (AE-299999)
