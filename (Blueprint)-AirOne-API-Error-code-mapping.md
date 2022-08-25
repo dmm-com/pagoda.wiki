@@ -1,8 +1,8 @@
 * Invalid user input error (AE-100000)
     - luck of parameters (AE-110000)
-        - エントリ名がない (AE-111000)
-        - エンティティ名がない (AE-112000)
-        - 必須属性がない (AE-113000)
+        - No Entry name (AE-111000)
+        - No Entity name (AE-112000)
+        - No mandatory attribute value (AE-113000)
 
     - parameter type is wrong (AE-110000)
     - general error (AE-199999)
